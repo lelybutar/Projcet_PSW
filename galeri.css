@@ -1,0 +1,149 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    margin: 0;
+    background: #BCA37F;
+}
+header{
+    right: 0;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: transparent;
+}
+
+header .logo img{
+width: 300px;
+height: 150px;
+transition: transform 0.2s; 
+margin-top: 20px;
+padding: 10px;
+}
+
+/* Efek hover */
+header .logo img:hover{
+transform: scale(1.1); 
+}
+
+.navlist {
+display: flex;
+}
+.navlist ul li a{
+text-decoration: none;
+}
+.navlist a{
+color: black;
+margin-left: 60px;
+font-size: 30px;
+font-weight: 600;
+border-bottom: 2px solid teal;
+transition: all .55s ease;
+text-decoration: none;
+background: #FFF2D8;
+padding: 20px;
+border-radius: 20px;
+}
+
+.navlist a:hover{
+    background: transparent;
+    border: 1px solid white;
+    transform: translate(10px);
+    border-radius: 10px;
+}
+ul.navlist {
+list-style-type: none;
+}
+
+ul.navlist li {
+list-style: none;
+}
+#menu-icon{
+color: white;
+font-size: 35px;
+z-index: 10001;
+cursor: pointer;
+display: none;
+}
+.container{
+    max-width: 2200px;
+    margin: 150px;
+    background: #FFF2D8;
+    overflow: auto;
+    color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px; 
+    
+}
+.gallery{
+    margin: 20px;
+    border: 5px solid black;
+    border-radius: 10px;
+    float: right;
+    width: 390px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+.gallery img{
+    width: 100%;
+    height: auto;
+}
+.desc{
+    padding: 15px;
+    text-align: center;
+    margin-top: 5px;
+}
+.dua {
+text-align: center;
+background-color: #EAD7BB;
+color: black;
+padding: 0px; 
+margin: 5px; 
+border-radius: 100px;
+}
+
+.gallery:hover{
+    transform: scale(1.1);
+}
+footer {
+    float: left;
+    width: 100%;
+    background:#BCA37F;
+    text-align: center;
+    padding: 50px 10px;
+  }
+@media (max-width: 990px) {
+    #menu-icon {
+        display: block;
+    }
+    .navlist{
+        position: absolute;
+        top: 100%;
+        right: -100%;
+        width: 300px;
+        height: 40vh;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        padding: 30px 20px;
+        transition: all .55s ease;
+    }
+    .navlist a{
+        margin-left: 0;
+        display: block;
+        margin: 7px 0;
+    }
+    .navlist.open{
+        right: 0;
+    }
+}

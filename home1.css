@@ -1,0 +1,152 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+    list-style: none;
+    text-decoration: none; 
+    background: #BCA37F;   
+}
+*body{
+    font-family: 'poppins', sans-serif;
+  background: #BCA37F;
+}
+header{
+    right: 0;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 9%;
+}
+.navlist{
+    display: flex;
+    border-radius: 20px;
+}
+header .navlist a{
+    color: black;
+    margin-left: 60px;
+    font-size: 30px;
+    font-weight: 600;
+    border-bottom: 2px solid teal;
+    transition: all .55s ease;
+    text-decoration: none;
+    background: #FFF2D8;
+    padding: 15px;
+    border-radius: 20px;
+}
+.navlist a:hover{
+    background: transparent;
+    border: 1px solid white;
+    transform: translate(10px);
+    border-radius: 10px;
+}
+header .logo img {
+    width: 200px;
+    height: 100px;
+    transition: transform 0.2s;
+    margin-top: 20px;
+    padding: 10px;
+  }
+  header .logo img:hover {
+    transform: scale(1.1);
+  }
+  .container {
+    max-width: 1200px; /* Sesuaikan dengan lebar konten yang diinginkan */
+    margin: 0 auto;
+    background:#FFF2D8; /* Ganti warna latar belakang sesuai kebutuhan */
+    border-radius: 10px;
+    margin-top: 20px; /* Sesuaikan dengan tinggi header */
+  }
+  
+  .des {
+    text-align: justify; /* Ratakan teks ke kiri dan kanan */
+    padding: 20px;
+  }
+.des h1{
+    background: #FFF2D8;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+}
+.des p{
+    background: #FFF2D8;
+}
+.des h3{
+    background: #FFF2D8;
+}
+.container  .des  {
+    background: #FFF2D8;
+    text-align: center;
+    max-width: 2200px;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+  .foto {
+    display:flex;
+    justify-content: center; 
+    margin-top: 50px;/* Foto-foto diatur ke kanan */
+    
+}
+  .foto img {
+    width: 200px;
+    height: 200px;
+    margin-left: 20px; /* Beri jarak antara foto-foto */
+    background: #FFF2D8;
+    max-width: 1200px;
+    padding: 10px;
+  }
+
+#menu-icon{
+    color: white;
+    font-size: 35px;
+    z-index: 10001;
+    cursor: pointer;
+    display: none;
+}
+.dua h1{
+    justify-content: right;
+}
+footer {
+    float: left;
+    width: 100%;
+    background:#BCA37F;
+    text-align: center;
+    padding: 50px 10px;
+  }
+@media(max-width: 1535px){
+    header{
+        padding: 15px 3%;
+        transition: .2s;
+    }
+}
+@media (max-width: 990px) {
+    #menu-icon {
+        display: block;
+    }
+    .navlist{
+        position: fixed;
+        top: 100%;
+        right: -100%;
+        width: 300px;
+        height: 40vh;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        padding: 50px 20px;
+        transition: all .55s ease;
+    }
+    .navlist a{
+        margin-left: 0;
+        display: block;
+        margin: 7px 0;
+    }
+    .navlist .open{
+        right: 0;
+    }
+}

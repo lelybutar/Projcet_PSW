@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        *{
+            background: #BCA37F;
+        }
+        .satu {
+            background-size: 100px;
+        }
+        .satu h1{
+            text-align: center;
+            font-family: 'Eagle Lake', serif;
+            font-size: 20px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            background: #FFF2D8;
+            border-radius: 10px;
+        }
+        .video-container {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            background: url('background-image.jpg'); 
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+           background: #FFF2D8;
+           padding: 50px;
+           border-radius: 10px;
+        }
+        .navlist{
+            display: flex;
+            border-radius: 20px;
+            justify-content: center;
+            text-decoration: none;
+            list-style: none;
+    }
+    .navlist li{
+        text-decoration: none;
+    }
+    .navlist a {
+    color: black; /* Ubah warna teks menjadi warna yang Anda inginkan */
+    /* Sisa gaya CSS lainnya */
+}
+        .navlist a{
+            color: black;
+            margin-left: 60px;
+            font-size: 30px;
+            font-weight: 600;
+            border-bottom: 2px solid teal;
+            transition: all .55s ease;
+            text-decoration: none;
+            background: #FFF2D8;
+             padding: 15px;
+            border-radius: 20px;
+    }
+    .custom-hr {
+          border: 3px solid black; /* Ganti ketebalan dan warna sesuai kebutuhan */
+        }
+    .navlist a:hover{
+        background: transparent;
+        border: 1px solid white;
+        transform: translate(10px);
+        border-radius: 10px;
+}
+    </style>
+</head>
+<body>
+    <div class="satu">
+        <h1>VIDEO DARI SIREGAR AEK NALAS</h1>
+
+        <hr style="border: 2px solid black;">
+
+    </div>
+    <div class="video-container">
+        <video controls>
+            <source src="vd1.mp4" type="video/mp4">
+            Maaf, browser Anda tidak mendukung elemen video.
+        </video>
+    </div>
+    <div class="navlist">
+        <li><a href="awal.html">BACK</a></li>
+    </div>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <style>
+    *{
+        margin: 0px;
+        padding: 0px;
+        font-family: sans-serif;
+        box-sizing: border-box;
+
+    }
+
+    .contact{
+        min-height: 100vh;
+        background-color: #BCA37F;
+        padding: 50px;
+        text-align: center;
+
+
+    }
+
+    .container{
+        max-width: 800px;
+        margin: 0 auto;
+
+    }
+
+    .container h2{
+        font-size: 36px;
+        margin-bottom: 40px;
+        color: #333;
+    }
+    .contact-wrapper{
+            display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                grid-gap:30px
+
+            }
+            .contact-form{
+                text-align: left;
+
+            }
+            .contact-form h3{
+                font-size: 24px;
+                margin-bottom: 20px;
+                color: #333;
+
+            }
+
+            .form-group{
+                margin-bottom: 20px;
+
+            }
+
+            input, textarea{
+                width:100% ;
+                padding: 12px;
+                border-radius: 8px;
+                border: none;
+                background-color:#f8f9fa;
+                color: #333;
+            }
+
+            input:focus,
+            textarea:focus{
+                outline: none;
+                box-shadow: 0 0 8px #bbb;
+            }
+            button{
+                    display: inline-block;  
+                    padding: 12px 24px;
+                    background-color: #e8f0fe;
+                    color: black;
+                    border: none;
+                    cursor: pointer;
+                    transition: 0.3s ease;
+            }
+            button:hover{
+                background-color: #e8f0fe;
+
+            }
+
+            .contact-info{
+                text-align: left;
+
+            }
+
+            .contact-info h3{
+                    font-size: 24px;
+                    margin-bottom: 20px;
+                    color: #333;
+
+            }
+            .contact-info p{
+                margin-bottom: 10px;
+                color: #555;
+
+            }
+            .contact-info i{
+                color: #4caf50;
+                margin-right: 10px;
+
+            }
+            .navlist{
+            display: flex;
+            border-radius: 20px;
+            justify-content: center;
+            text-decoration: none;
+            list-style: none;
+    }
+    .navlist li{
+        text-decoration: none;
+    }
+    .navlist a {
+    color: black; 
+}
+        .navlist a{
+            color: black;
+            margin-left: 60px;
+            font-size: 10px;
+            font-weight: 600;
+            border-bottom: 2px solid teal;
+            transition: all .55s ease;
+            text-decoration: none;
+            background: #FFF2D8;
+             padding: 15px;
+            border-radius: 20px;
+    }
+    .navlist a:hover{
+        background: transparent;
+        border: 1px solid white;
+        transform: translate(10px);
+        border-radius: 10px;
+}
+            @media screen and (max-width: 768px) {
+                .container{
+                    padding: 20px;
+                }
+                .contact-wrapper{
+                    grid-template-columns: repeat(2, 1fr);
+                    
+                }
+            }
+   </style>
+    </head>
+
+    <body>
+        <section class="contact">
+            <div class="container">
+                <h2>
+                    Contact Me</h2>
+                    <div class="contact-wrapper">
+                        <div class="contact-form">
+                            <h3>Send Us message</h3>
+                            <form>
+                                <div class="form-group"><input type="text" name="name"  placeholder="Your Name">
+                                </div>
+                                <div class="form-group"><input type="email" name="email"  placeholder="Your Email">
+                                </div>
+                                <div class="form-group">
+                                    <textarea name="message" placeholder="Your message"></textarea>
+                                </div>
+                                <button type="submit">Send message</button>
+                            </form>
+                        </div>
+                        <div class="contact-info">  
+                            <h3>contact information</h3>
+                            <p><i class="fas fa-phone"></i>082163282837</p>
+                            <p><i class="fas fa-envelope"></i>lelybutarbutar15@gmail.com</p>
+                           <p><i class="fa-brands fa-instagram"></i>@lelybb_</p> 
+            </div>
+            <div class="navlist">
+                <li><a href="awal.html">BACK</a></li>
+            </div>
+        </section>
+   </body>
+</html>

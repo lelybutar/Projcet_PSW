@@ -1,0 +1,122 @@
+* {
+    background: #BCA37F;
+  }
+  
+  footer {
+    background-color: #BCA37F;
+    padding: 20px 0;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .footerContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .socialIcons {
+    display: flex;
+    justify-content: center; /* Menggunakan justify-content untuk mengatur posisi horizontal ke tengah */
+    align-items: center; /* Menggunakan align-items untuk mengatur posisi vertikal ke tengah */
+    margin:350px;
+  }
+  
+  .socialIcons a {
+    text-decoration: none;
+    padding: 10px;
+    background: #FFF2D8;
+    margin: 10px;
+    border-radius: 50%;
+    list-style: none;
+  }
+  
+  .socialIcons a i {
+    font-size: 2em;
+    color: black;
+    opacity: 0.9;
+    list-style: none;
+  }
+  
+  .socialIcons a:hover {
+    background:#FFF2D8;
+    transition: 0.5s;
+  }
+  
+  .socialIcons a:hover i {
+    color: white;
+    transition: 0.5s;
+  }
+  
+  .footerNav {
+    margin: 30px 0;
+  }
+  
+  .footerNav ul {
+    display: flex;
+    justify-content: flex-start;
+    list-style: none;
+  }
+  
+  .footerNav ul li a {
+    color: black;
+    margin: 10px;
+    text-decoration: none;
+    font-size: 1.3em;
+    opacity: 0.7;
+    transition: 0.5s;
+    background: #FFF2D8;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 150px;
+    list-style: none;
+  }
+  
+  .footerNav ul li a:hover {
+    opacity: 1;
+  }
+  .navlist{
+    display: flex;
+    border-radius: 20px;
+    justify-content: center;
+    text-decoration: none;
+    list-style: none;
+    background: #FFF2D8;
+    
+}
+.navlist li{
+text-decoration: none;
+list-style: none;
+}
+.navlist a {
+color: black;
+}
+.navlist a{
+    color: black;
+    margin-left: 60px;
+    font-size: 30px;
+    font-weight: 600;
+    border-bottom: 2px solid teal;
+    transition: all .55s ease;
+    text-decoration: none;
+    background: #FFF2D8;
+     padding: 15px;
+    border-radius: 20px;
+    list-style: none;
+}
+  .navlist a:hover{
+    background: transparent;
+    border: 1px solid white;
+    transform: translate(10px);
+    border-radius: 10px;
+}
+  @media (max-width: 1200px) {
+    .footerContainer {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+  
